@@ -1,0 +1,13 @@
+{
+  "tipo": "control",
+  "producto": "arin-data",
+  "secuencia": 2,
+  "emitido": "2026-12-10T15:12:00+00:00",
+  "bloqueo_total": false,
+  "mensaje": "",
+  "cerrar_sesiones_antes_de": null,
+  "usuarios_bloqueados": [],
+  "clientes": {},
+  "instalaciones": {},
+  "firma": "UwHwaPosKTaWA/EviP7WSgttWrHu3mowZx380AnLonsdcA2/5f9PJVLhQUWOWCfIxlbHxVuH2K2j15WTaxrRBw=="
+}
