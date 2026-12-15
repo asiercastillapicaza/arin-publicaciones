@@ -1,13 +1,13 @@
 {
   "tipo": "control",
   "producto": "arin-data",
-  "secuencia": 6,
-  "emitido": "2026-12-15T21:46:43+00:00",
+  "secuencia": 7,
+  "emitido": "2026-12-15T22:24:26+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
   "usuarios_bloqueados": [],
   "clientes": {},
   "instalaciones": {},
-  "firma": "tiBcPDuuoH6GhBap7FLVyhjoJhwYwrz31UnX3arFk16KT2BD+iJhj6d8TwgGaVGQsnMuUCH18dixfDglaGvABg=="
+  "firma": "Zw9cE3sHXJUubv0opKdiLtFvpYJif4RQE4U1kya3o25gW+Bjdcb2oiMIFVYSmQ70ZNbuwwz+LPaJ9WupXo2uCA=="
 }
