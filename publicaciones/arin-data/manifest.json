@@ -1,10 +1,10 @@
 {
   "app": "ARIN DATA",
-  "version": "2026.12.15.1",
-  "fecha": "2026-12-15T22:44:22",
-  "archivo": "ARIN_DATA_2026.12.15.1.zip",
-  "sha256": "fd69ee871a5f639fe2139da5a86122f8bb4eb38d416bab88dd7eb581bc032acd",
-  "tamano": 1440096,
+  "version": "2026.12.15.3",
+  "fecha": "2026-12-15T23:24:47",
+  "archivo": "ARIN_DATA_2026.12.15.3.zip",
+  "sha256": "9c8833e392e3882be08cbd7c338649c7613944f7426164405afd1fbef732d372",
+  "tamano": 1440063,
   "notas": "",
-  "firma": "zBLQI5wgLK7Z1ULq7WMiiOd+ciNLy3zcR1yROwTAiMSEi+R2PT6fnNtL9GQRks2E+imeg4JIkhtDbiWfWlG5Cg=="
+  "firma": "JX7qtH7AiNtOI/VcN+gDT0QXPZ+EF3cRUKlh5frFCL6k+1PLmUqEc/0ahxZ+/BDu3vMlxHLbw/o+v3/TpIUdBA=="
 }
