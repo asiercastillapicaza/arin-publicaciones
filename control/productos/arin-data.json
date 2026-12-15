@@ -1,8 +1,8 @@
 {
   "tipo": "control",
   "producto": "arin-data",
-  "secuencia": 9,
-  "emitido": "2026-12-15T22:32:37+00:00",
+  "secuencia": 10,
+  "emitido": "2026-12-15T23:00:03+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
@@ -14,12 +14,13 @@
       "cliente": "",
       "hasta": null,
       "claves": {
-        "2026.12.15.2": "NVR9e9yVtYkzpAPsJzdu4c3aaEqotlOqdcD5/rSkEmDSPGS6FjfDE2aAzZJMyrk6m2MCVIepLoH2dKhFMbsTeelCavQjAEzuU5kE1syEc5ZhCAiVzV5i8Usgl+0=",
-        "2026.12.15.3": "JmoYzjFpWKYImh3FaL8pjix8/tGxzD354JTajyh4SWbSF7MQtQfDBqf+uP1UdmNKrnJ5oKCKj5SnGan25h/xQAcXKOiO2hnRm4qLbcBp9Um3nld0kS2WmRo1hjE=",
-        "2026.12.15.4": "xWhfeZMQ7yrVTX4TmcmE7aWB046QOCOX1/fGcDXZx2p4FWm+t/J3Tikk0UF5FSRnqS0mg9tX/ysheQQZcdS+dlfrBFbE7bRmmkP9PETbNGlZZFyrLvRkRMXynH8="
+        "2026.12.15.2": "2/yKCvGjIm7xtjiK/jgM+yCBi1xgzqbcseMSXPMDfzwFjRuwbxcOwXL7opo0QE5gRl/NuDzR6nTcooImCs1nsICXwWVOHigTv9ymnU85a28FsWi8XhOFrehOhSE=",
+        "2026.12.15.3": "2PGyBpa5zafBQXQvi/KJ0QjXXOw+JvpaVrAzQ+elXw2Ak76/OSGKNCu3Kk7d4avCCNpwC2CA1fFavqXwLiO6RgbUkOXxjm7KsTluUzFUvwnOQd22MI9WkQwr3ts=",
+        "2026.12.15.4": "e+lG3vxyO6sG6vAN5Xf0wrU4UljtL1brES9Ayfl2RwUa+9EK1wFT3iqbrcyL9IH1QQEc4+/v0Y/SgUJk+9Y3O0OXIJbJEGryGmy/iAPZYjHHDinrl3ZWxAglDyY="
       },
-      "bloqueados": "u1BxsNw67kV6cnKKBFcWdsmQ9Ce8f4qAz+R/+DKwPEWdtaOSiFzjOkGCGXPUk5bSRiWlQ6Rv93KInk6TPWg="
+      "bloqueados": "utnFF1T2RTELHgmX1G8pFpnfMY1lmf+B/mXJ5uBEyQ9Bd56jIpZzBArgvzJZ5SwYw81Q26E+voEyUvXzEBg=",
+      "acceso": "JYGSfPdl2GU52qNrdeSnePSIkbOlktlBgvHET4O8chzfUgFtuSxcOV8JpwTAfRDmxVV/fyNiy7TyC/S5vfENyjcB4ceGvbbawEnPYp2zUtCatPp9jWP5TrsJCYxavnVbiuSBH4580ixEO30x02RI+uG9bbne3yR+NLOVoEbtlHwvJduV8w1sTW2rYVmGNmo13fFcP/wI6qIPVqP7EKlQdorHEmUrzzWk7q+BJWfDqw28AJSRkg=="
     }
   },
-  "firma": "UiF1jsWJOuIxTad7mRcz3eS79DOgPyLNSCrP/rXUQtUME1EBRFmUMGTv60XfIR2zq7QVwBd8FpTuipSx/xujAQ=="
+  "firma": "oBY3dx9W9LXIUXHe0XllP08cJh+fumDPviRv+vPPRDeZksWe6A7NRuEkP8m3R9TYf09rOqMO8fJhpIP2TsEWAA=="
 }
