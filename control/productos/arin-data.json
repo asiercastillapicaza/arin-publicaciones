@@ -1,13 +1,25 @@
 {
   "tipo": "control",
   "producto": "arin-data",
-  "secuencia": 8,
-  "emitido": "2026-12-15T22:28:02+00:00",
+  "secuencia": 9,
+  "emitido": "2026-12-15T22:32:37+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
   "usuarios_bloqueados": [],
   "clientes": {},
-  "instalaciones": {},
-  "firma": "QU2XH6VSIVZrsixqjD4BEVf6kfbqRYdkugUbHqF8eTQNL5jx+fnp5hl0KKu5Vs6BVWLt1Itd/NyaA9tA8mAABQ=="
+  "instalaciones": {
+    "091d120e095a4d11": {
+      "estado": "autorizada",
+      "cliente": "",
+      "hasta": null,
+      "claves": {
+        "2026.12.15.2": "NVR9e9yVtYkzpAPsJzdu4c3aaEqotlOqdcD5/rSkEmDSPGS6FjfDE2aAzZJMyrk6m2MCVIepLoH2dKhFMbsTeelCavQjAEzuU5kE1syEc5ZhCAiVzV5i8Usgl+0=",
+        "2026.12.15.3": "JmoYzjFpWKYImh3FaL8pjix8/tGxzD354JTajyh4SWbSF7MQtQfDBqf+uP1UdmNKrnJ5oKCKj5SnGan25h/xQAcXKOiO2hnRm4qLbcBp9Um3nld0kS2WmRo1hjE=",
+        "2026.12.15.4": "xWhfeZMQ7yrVTX4TmcmE7aWB046QOCOX1/fGcDXZx2p4FWm+t/J3Tikk0UF5FSRnqS0mg9tX/ysheQQZcdS+dlfrBFbE7bRmmkP9PETbNGlZZFyrLvRkRMXynH8="
+      },
+      "bloqueados": "u1BxsNw67kV6cnKKBFcWdsmQ9Ce8f4qAz+R/+DKwPEWdtaOSiFzjOkGCGXPUk5bSRiWlQ6Rv93KInk6TPWg="
+    }
+  },
+  "firma": "UiF1jsWJOuIxTad7mRcz3eS79DOgPyLNSCrP/rXUQtUME1EBRFmUMGTv60XfIR2zq7QVwBd8FpTuipSx/xujAQ=="
 }
