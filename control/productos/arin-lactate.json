@@ -1,13 +1,13 @@
 {
   "tipo": "control",
   "producto": "arin-lactate",
-  "secuencia": 2,
-  "emitido": "2026-12-17T20:11:46+00:00",
+  "secuencia": 3,
+  "emitido": "2026-12-17T22:01:37+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
   "usuarios_bloqueados": [],
   "clientes": {},
   "instalaciones": {},
-  "firma": "X0PyOuTbfk1KzeDY1GNh61E7GY3Ri3ulcyIHtZFqG0DX9igfnpbF4OgsUuObc2g8HQN441EwAtJ60eIM4pYDCg=="
+  "firma": "SK5PJp7GKxSuiuznn0DggqFBURY7LnVNWRt3lhIMkqQOzE3f7D1iyLwREr/VkE6U3Z7jKMmSNBfL3fqN/BhdBg=="
 }
