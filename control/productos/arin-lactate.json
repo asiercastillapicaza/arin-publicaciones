@@ -1,13 +1,26 @@
 {
   "tipo": "control",
   "producto": "arin-lactate",
-  "secuencia": 4,
-  "emitido": "2026-12-17T22:50:14+00:00",
+  "secuencia": 5,
+  "emitido": "2026-12-18T10:59:06+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
   "usuarios_bloqueados": [],
   "clientes": {},
-  "instalaciones": {},
-  "firma": "YAIxZyabd99FHfWxqMMxs2oiotWDp4XBiTBVMR179dUeBGIXXHVxTpfk4OkX4Ri/4FbHLZAxU/ynEpspU98dAg=="
+  "instalaciones": {
+    "380a503528af4dce": {
+      "estado": "autorizada",
+      "cliente": "",
+      "hasta": null,
+      "claves": {
+        "2026.12.17.1": "/Ab6IiSHKnL1d6tZx/ZwCVDt1nA6K6rgauzro4Nb8xaywrsddR4ZdmdGIubFcoowRw+ExWSQWk/NnfZIrSFNWCEZw6qIEM7Z2FM15qtZhU9AAdb+C0aoBsnTSd8=",
+        "2026.12.17.2": "Ny9EQzuT82pSNgV+vFZLplgIwsTTsl48FO2ELuN15wRye6unfp5moZr9AfeYwMr83+fzFjV+boOIIjqkigbziW1skSLYmcYImuPA0jjnEFLRKOmNNowFiqWkwMo=",
+        "2026.12.17.3": "eTaFCBnyOLmOJJDOSi3gePOeyspDEMWvLN1uvKx+yF+VdaChvodUjEllB2aHYvXYtJarPZhqviq8InKelKjylCdsKZz3y2LmPjqfRYYzYHy3qmXYNUhpbFKcXf8="
+      },
+      "bloqueados": "YfV5idzi2WiFQyxKWgrKcp0eHJb3x5sidLTCnjL7XUlAi372KgsiMkM7BEfSCwA1qL7nwNs0a/2JVemDGsI=",
+      "acceso": "IiC5POajyW8WoGgtAmQNHYPL4NGAOORD+Nr0EfPo+29zu9HtiOV4BYUwgQIfnlCewzjelBUwlcmHznWXSM/5UP7vsp17TvZwxALIZY/3KKAupHEXdDwopXVXxWSbzMXigOT0bssb0EhXMfDS3PzfF0Cva0ZVthMWbADq1DRF0giWSJlwiqdvV07WX5StyfjeInvbbUEthrbll3CQDNWDTj4sM291lnrshkMDkz+V2D8gDeoQtAMaYgtzqwcIgYGDUQ=="
+    }
+  },
+  "firma": "IA6XOqH6b5zZEynr8EW5KYDGsbTG1YBJrToUXGN0xP5/ra5LgKJYXBrCjXtwNPITGkbK1RsfhKTVZ3SpQQ9QDQ=="
 }
