@@ -1,8 +1,8 @@
 {
   "tipo": "control",
   "producto": "arin-lactate",
-  "secuencia": 7,
-  "emitido": "2026-12-18T13:13:38+00:00",
+  "secuencia": 8,
+  "emitido": "2026-12-21T19:29:19+00:00",
   "bloqueo_total": false,
   "mensaje": "",
   "cerrar_sesiones_antes_de": null,
@@ -14,25 +14,25 @@
       "cliente": "",
       "hasta": null,
       "claves": {
-        "2026.12.17.1": "/QLjR+pEOBuImuPQrtFvXUXol0kuxomK3xM6NMrXmEGKPmoFQVDEvbwLYT5uvEuDCIgeMHzsRppz4XOpttYSZbDBnV1/nApi/nN29Zw6vlqgWRDp/ceoyy4hc3M=",
-        "2026.12.17.2": "rZm7pvdTU9r7yJ4+eQQWNXnPd+GUFJq+mxOkCAWbB2EolXQtp5ZQDj7iN0IxHzme8pKzhWsm2LYl3iAgtBdE9LCO8n69lqbwlxawkHIjTKMOvSyNPAon8cm7cuA=",
-        "2026.12.17.3": "yRL6tZcmqT73SQzCA3+j2EcEsRoJhPFd4hDzTj+n5UfEoeZDzTXZRZamgRo5BoO4pD4bAwrc7EHA0zGK6trMkwdZLlm4In9WLfP67oZaZIYIFRngxMJK6KlAEdU="
+        "2026.12.17.2": "Jq8M6SReZpPo7ftqR348c4Pco8EqYfnITUIoctObMCYnDvyDz96mPMHG3Jtu8jnazB5Aa6r9N1bpZG3YzZRwhj8Mzkkuty+7Gi08rArI0KBOxlRunMni6mjMTMs=",
+        "2026.12.17.3": "p3ege+Vy8Vy02ciechnjFCxyGvJjdmYQARCd0hfVMC6YM/KDYQym7e+8b9Kw7bIy28eZ7+nxS9fl+2eBYUmqrbok5pVUy5vWp3Agj+UOvc7QA1RBECA1coU5baA=",
+        "2026.12.21.1": "P1DdY0t3jRb5k9OsJM63ZyZtbMIrhXOt6acTy7aQKHxdh2U72yST8R1rqc/LsZFWUX7lYp0EE1iXw3lOA6lJ3w0mGAjKmUEFoJIVJk7RZuozGU2XdkWOOLpOXaA="
       },
-      "bloqueados": "2G5g2iSZjYlct3xSEPnaKWU6UIq4ubUHWdVijKQDqnnu/Uiu5+ppeblpz8aBFVCcByhtpzCrhJUR18ApNIU=",
-      "acceso": "C4dp3PfRSOuRUCt5UZUw77stbb/TkU9BMEl0q8mhLBrBLxCJtnq3Agsf3yFriwWdNcNqLkFQZaOU38/w/dQiqp+kWkXYYSh6PuzkjurUoiF5b2oxPHAxVkLGKCj1OiMIVM/Mh1ERBYRvEjb1taEOQyd3XJB3V/xyomPBKtcN5q07nMVSsk2iftEgWy2bQNv+YqXz0EucASvyZM4vG54DUfOlanXCrc0A7RZrdK0mjq7L7/KBQ3iYHQcxMUTG4/bvHg=="
+      "bloqueados": "n7wbJ+z6n451SyCkusyZ97om8T7vjwC/iKgY0YjMdXk/GiXn8qWU2rlr86CglkxGWmj/Km9dWpE6hLxoD9k=",
+      "acceso": "Nt+KclL5Dxvayk9slD3WH0PmdZ9g6sfxGn1ht+7s0lswKL0F3u8wlB79pGWT+YBpcW2tI+aGRIxkp1t58ydek89PNYeJbw3kIwH3VQ1Jg312kMtXRQTR/DguInKELIzyeFghYb5MJ0+1z3UB5t0YchTB5GEQ7mNVh+wKIRZlkilXjiGdq6qltD4Ixy18dl9WKzlzJxg3uURLt1+SUEwGP/8f0q6qLm2hcJfcymL4LU2tGNr7TPHUovTLiC+FIyMT2g=="
     },
     "72629e76b2cc4b6a": {
       "estado": "autorizada",
       "cliente": "",
       "hasta": null,
       "claves": {
-        "2026.12.17.1": "jGqfsEmsA82m48B3I2qx3A+UjLNLEJRY8UzD6gRxzibUu8ezyRiiTntgn18hHvT6yFLJ7UF7aZLKmXTPh87nEfnmgB98NWzSlZktTPcjnxZuDMBEGQH37R9HkHk=",
-        "2026.12.17.2": "8WQH/6vlACgQ2nz5qBS6yYEqZEQu52g3teHPZBrrVxbYTOI6dX+NNm+Ei6bhUU7TwF+x6N4v2JKMBlmnDpBX513R7Bl9H1a1HLw0DftAUM6vbbADXBEANzU3/Y4=",
-        "2026.12.17.3": "tmwSRwep50A6ln8ufai/QsGfw1lnIG/U0Ffa5jJ7n0V+6bV1O/J7ZIpw/pk4me4ZvqjkFdRiIW4E09BVdRQv4+Qc+Ze9nr01v3WqrS8sY1xZxfA+JDSFrRv8Ono="
+        "2026.12.17.2": "z5M0UGa+G7HOl+47rGH5t+ZR1xZzUM3C6/yjdSjiAQEItHYWhANhZKDDlZtT7zuVO0taFesapYhZNzw6eS7KmRbbNEa4zqEoVRMDZ5mYD0TbpZEDao7u/AaWir4=",
+        "2026.12.17.3": "7Pp60JGfImzXE0ZAn/KZPtDf3M4rWYtBVr9C7S6BnA/3q7KJD9iRCm3TmSzx5V95v6WzIjWmyVZMZKfp7NrNZmvtk6q8/0lWpP/C7MXCxjt0ySzWRmn2S+m5LcU=",
+        "2026.12.21.1": "R4YgiWZR7z+bZavHzBULsTJI/K6Oi2Im7HwKVwcOmlldGsRGD87VoU160qA0UCJ0qzoBL6W/7Y+aiFAwHwsUPgpsrjLbj1cs3Zhl+Rj2oFqJ8dgqONfj9jspzYI="
       },
-      "bloqueados": "J6pKJh/E+svoBY3YMUM2XH6ei1yTetYaAv4zN06DIFXqoejFvm5tv9RsfjDjQbi5xiADQjwvRyltQNnZME4=",
-      "acceso": "NYxST8Y0onbCj3WvuZGezKRpUz5OsrXPG6e8XVOrHiSHp/E1QillYd+iRO/jiPpjkcfleXQOsQDW4L2nDOW24/+j8oLZ0+aSZ29deOlVQXIYe7yusIlLW1s55STl7DHDKZ9+F2FC9Qpgvl62INr5mFZIGsX9LK0KsqTyu0Z5yNOElVKYL1OnFONVWKLzSfyWPW9udN4Sag0StO78mqSMDvgu073jJhOjAr/mMMi7Y9l5AFe103nF"
+      "bloqueados": "WCn/zoN6RUj4jH4uM2Qv4KeqMzQiWdlRHbOgjhSmNAqhNs7EL6y0XRvnWBNKldFh9wrzjNRxNQMkhnR6edw=",
+      "acceso": "e/JsTJT3EuXwlMtGmEhoy3A1+vjNjRyITJGf0AgQrhpIa7yN2Hw+fko1Al0le80Mxc8ts8PK5ydbY9MUvWiA2gzDtyMGi20bfm8P6YNNvd8OJPVEdXj1EIPahkrE/8SkVqnnT806mw1SZOsqBKWBxd+M2gbdQQI4i8lcwgtaFGF/hRV70k0ev9XdhjGKk9OzpM1EzBXezoosIdEe+yZZxyhktYYzTrDkbgV+AYcTPS2Ydlo4bd0M"
     }
   },
-  "firma": "6bR37VEhf6fT5y9NAfIUueDhpqIwMipybBpx/Z2uRHuLHc4k//8I+Dd1I2e079zI6gcckBFjF/S5rwyyTvpQAQ=="
+  "firma": "JIoVDPTA/5G+wTsO3sW8JogRRwXK3indVOl8aPvfSQUS2SpPXYSzfYe13VtqxBkyTJY4c617M00AQzNmX7jiBA=="
 }
